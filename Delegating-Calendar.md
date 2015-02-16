@@ -9,11 +9,11 @@ To delegate your calendar:
  
 What are the delegate permission levels?
 
-    Reviewer     With this permission, the delegate can read items in the manager's folder.
+Reviewer  -   With this permission, the delegate can read items in the manager's folder.
 
-    Author     With this permission, the delegate can read and create items, and change and delete items that he or she creates. For example, a delegate can create task requests and meeting requests directly in the manager's Task or Calendar folder and then send the item on the manager's behalf.
+Author -    With this permission, the delegate can read and create items, and change and delete items that he or she creates. For example, a delegate can create task requests and meeting requests directly in the manager's Task or Calendar folder and then send the item on the manager's behalf.
 
-    Editor     With this permission, the delegate can do everything that an Author has permission to do and additionally can change and delete the items that the manager created.
+Editor -    With this permission, the delegate can do everything that an Author has permission to do and additionally can change and delete the items that the manager created.
 
 * Click Update.
 
