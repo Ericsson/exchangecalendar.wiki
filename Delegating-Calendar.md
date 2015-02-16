@@ -6,6 +6,15 @@ To delegate your calendar:
 * In the Shared by me box, you can see of the persons to whom you delegated your calendar.
 * Click Update on selecting any of the person in the box to change permission and other properties for that person.
 * In the drop-down box under calendar folder permission level, select Make changes AND manage sharing.
+ 
+What are the delegate permission levels?
+
+    Reviewer     With this permission, the delegate can read items in the manager's folder.
+
+    Author     With this permission, the delegate can read and create items, and change and delete items that he or she creates. For example, a delegate can create task requests and meeting requests directly in the manager's Task or Calendar folder and then send the item on the manager's behalf.
+
+    Editor     With this permission, the delegate can do everything that an Author has permission to do and additionally can change and delete the items that the manager created.
+
 * Click Update.
 
 * After you've delegated your calendar, your delegate can sign in to their calendar and manage your calendar. For example, your delegate can follow these steps to create a new event on your calendar: (Depends on permission)
