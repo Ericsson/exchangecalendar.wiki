@@ -14,8 +14,8 @@ To delegate your calendar:
 
 To see others calendar that shared with you
     
-* Sign in to Calendar (the delegate's calendar).
-* Go to others calendar Tab. Enter the Email address of the Person who shared his/her calendar with you in shared with me box.
+* Sign in to Calendar 
+* In delgate calendar, Go to others calendar Tab. Enter the Email address of the Person who shared his/her calendar with you in shared with me box.
 * You can also select if you person is already listed in shared calendars box ( on right )
 *    
 * Verify that the delegated calendar shows up in the My Calendars list and select to create calendar.
