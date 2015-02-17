@@ -1,5 +1,5 @@
-You can download latest addon from here. 
-[https://github.com/Eicsson/exchangecalendar/archive/master.zip]
+You can download latest addon from here.
+https://github.com/Ericsson/exchangecalendar/archive/master.zip
 
 You will be downloading file exchangecalendar_master.zip 
 Unzip the file 📁 
