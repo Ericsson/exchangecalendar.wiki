@@ -1,5 +1,5 @@
-Using Thunderbird Features In Our Addon
-Extras contains several features added to addon other than EWS activities.
+### Using Thunderbird Features In Our Addon
+Extras contain  several features other than EWS activities.
 
 Highlighting Priority Emails
 This feature enables emails marked as Highest/High/Lowest/Low prority with different background row color.
