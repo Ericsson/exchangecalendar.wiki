@@ -7,14 +7,14 @@ Note:if you have already selected ignore future notification of releases, your t
 
 To change ignored status manually
 
-Using Ubuntu:
+Using Ubuntu
 
-go to : 1. Edit->Preference
+1. Edit->Preference
 2. in the Preference window choose Advancd
-3. Select General Tab.
+3. Select General Tab
 4. Click Config Editor
-5. Proceed with warning..
-   Under "Preference Name" 
-6. * select "extensions.1st-setup.others.warnAboutNewAddOnVersion" change to "true"
-7. * select "extensions.1st-setup.others.checkForNewAddOnVersion"  change to "true"
-8. Restart your Thunderbird.
+5. Proceed with warning
+6. Under "Preference Name"  
+  * select "extensions.1st-setup.others.warnAboutNewAddOnVersion" change to "true"
+  * select "extensions.1st-setup.others.checkForNewAddOnVersion"  change to "true"
+7. Restart your Thunderbird.
