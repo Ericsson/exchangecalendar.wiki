@@ -5,7 +5,7 @@ Once new add on is installed, To see new update, please restart your thunderbird
 
 Note:if you have already selected ignore future notification of releases, your thunderbird will not show any update prompt. 
 
-To change ignored status manually
+To change alert status manually
 
 Using Ubuntu
 
