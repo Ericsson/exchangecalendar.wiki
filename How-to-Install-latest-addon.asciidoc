@@ -5,6 +5,6 @@ https://github.com/Ericsson/exchangecalendar/archive/master.zip
 . "Unzip the file"
 . "In exchangecalendar-master folder"
 . "select all the items,compress them as zip"
-. "Rename the compressed .zip files to .xpi"
+. "Rename the compressed .zip file to .xpi"
 
 . "Then it is xpi add-on which can be installed"
