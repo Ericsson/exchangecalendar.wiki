@@ -19,3 +19,5 @@ Using Ubuntu
   * select "extensions.1st-setup.others.warnAboutNewAddOnVersion" change to "true"
   * select "extensions.1st-setup.others.checkForNewAddOnVersion"  change to "true"
 7. Restart your Thunderbird.
+
+''You should change the Adress to the new home''. Maybe someone can help to do it in the right way? I think "extensions.1st-setup" should be replaced.
