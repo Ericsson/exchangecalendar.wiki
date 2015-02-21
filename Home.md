@@ -6,4 +6,4 @@ The latest version released, can also be downloaded from https://github.com/Eric
 
 If you find problems please report them here in Issues https://github.com/Ericsson/exchangecalendar/issues
 
-You can also get latest code from our github page https://github.com/Ericsson/exchangecalendar/archive/master.zip
+You can also get latest code from our github page https://github.com/Ericsson/exchangecalendar/releases
