@@ -5,7 +5,10 @@ A proper Debian Package didn't need an auto-update from upstream.
 So I looked for removing the code. I found the following places:
 
 * chrome/content/check4lightning.js line 201-240
+: also line 180-200?
 * chrome/content/otherPreferences.xul line 66-72 and line 119-130
+
+Can I remove that lines without getting any problems?
 
 Can someone verify it?
 
