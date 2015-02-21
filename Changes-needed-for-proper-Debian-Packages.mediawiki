@@ -1,8 +1,8 @@
 ==Remove Auto-Update==
 
-A proper Debian Package didn't need an auto-updae from upstream. 
+A proper Debian Package didn't need an auto-update from upstream. 
 
-So I looked for removing the code. I fond the following places:
+So I looked for removing the code. I found the following places:
 
 * chrome/content/check4lightning.js line 201-240
 * chrome/content/otherPreferences.xul line 66-72 and line 119-130
