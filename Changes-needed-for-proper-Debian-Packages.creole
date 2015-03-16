@@ -5,8 +5,8 @@ A proper Debian Package didn't need an auto-update from upstream.
 Please add disableWarnAndUpdate() method to chrome/content/otherPreferences.js
 Will disable add on update on startup rather no update.
  
+{{{
 
-//This function to disable auto-update option in Debian packages 
 function disableWarnAndUpdate(){
     var tempPreference = Cc["@mozilla.org/preferences-service;1"].
     getService(Ci.nsIPrefBranch);
@@ -16,3 +16,4 @@ function disableWarnAndUpdate(){
  
 }
 window.addEventListener("load", function () { disableWarnAndUpdate();});
+}}}
