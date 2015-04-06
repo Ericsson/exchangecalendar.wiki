@@ -1,3 +1,3 @@
-Our Readme here [Readme.md][Readme.md]
+Link to [Readme.md][Readme.md]
  
 [Readme.md]:https://github.com/Ericsson/exchangecalendar/blob/master/README.md 
