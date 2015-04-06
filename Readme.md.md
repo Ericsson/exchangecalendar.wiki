@@ -1,1 +1,3 @@
-`[Readme.md](https://github.com/Ericsson/exchangecalendar/blob/master/README.md#installing-developement-tools)`
+[Readme.md][Readme.md]
+----------------------
+[Readme.md]:https://github.com/Ericsson/exchangecalendar/blob/master/README.md 
