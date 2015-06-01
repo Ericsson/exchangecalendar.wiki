@@ -3,7 +3,7 @@
 A proper Debian Package didn't need an auto-update from upstream. 
 
 open terminal
-cd to source folder 
+cd to source folder, 
 run ./build.sh -d
 
 -d:disabling updates 
