@@ -1,0 +1,14 @@
+EWS Mail Settings,
+  EWS based feature for mails in clients Thunderbird and sea-monkey
+
+to set right click on calendar(Calendar Tab),
+select Ews Exchange settings (picBelow)
+
+image::https://github.com/Ericsson/userguide-resources/blob/master/ews/images/thunderbird-calendar-popup.png?raw=true[Calendar popup]
+
+EWS Mail Settings(picBelow).
+then choose option to set delay, enable/disable mail syncing
+image::https://github.com/Ericsson/userguide-resources/blob/master/ews/images/thunderbird-calendar-ews-mail-settings.png?raw=true[EWS Mail Settings]
+
+
+Note: you may need a restart Thunderbird 
