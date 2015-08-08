@@ -13,8 +13,10 @@ Until fully automated during installation, you will have to add your Ericsson Ex
  
 
 5. Select "Use Exchange's autodiscovery function", fill in your username and domain, then click on "Perform autodiscovery".
-
- 
+If you connect with Microsoft Office 365 use following credentials:
+ * Server URL: https://outlook.office365.com/ews/exchange.asmx
+ * Email address: login which you use to login into MS Office 365
+ * User name: same as above
 
 6. Fill in your "Windows" password, save it (if you wish, but you'll get asked very very often if you don't), click on "OK".
 
