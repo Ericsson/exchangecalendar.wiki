@@ -11,5 +11,7 @@ then choose option to set delay, enable/disable mail syncing
 
 image::https://github.com/Ericsson/userguide-resources/blob/master/ews/images/thunderbird-calendar-ews-mail-settings.png?raw=true[EWS Mail Settings]
 
+The Accept/Decline/More buttons will appear on the e-mail: 
+image::http://807f2864.ftth.concepts.nl/thunderbird_event_buttons.png .
 
 Note: you may need a restart Thunderbird 
