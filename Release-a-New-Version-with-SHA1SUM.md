@@ -6,10 +6,10 @@
 
 * <b>create a tag with gpg sign</b> by using.
  
-----------
+---------- 
          git tag -m"comments" -s"tag version"
          example: git tag -m"signed tag" -s "v3.5.0"
-----------
+---------- 
 
 * <b>push tags</b> to GitHub repository using git push --tags.
 
@@ -18,16 +18,17 @@
          ex: v3.5.0 
 
 * release new version
+
         1. <b>build .xpi</b> file 
-----------
+---------- 
                         a)build.sh -u (preferred fr GitHub)  or
                         b)build.sh -d (for Debian users with no update from GitHub)
-----------
+---------- 
          
         2. <b>Create SHA1SUM</b> for file
-----------
+---------- 
                         openssl dgst -sha1 exchangecalendar-v3.5.0.xpi 
-----------
+---------- 
 
         3. finally <b>upload sha1 output file</b> exchangecalendar-v3.5.0.xpi in release draft,
           prefer including release notes, then <b>publish</b>.. 
