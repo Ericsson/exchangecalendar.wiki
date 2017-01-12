@@ -1,0 +1,1 @@
+Enabling NTLMV1 in Menu->preferences->Exchange Calendar-> Others
